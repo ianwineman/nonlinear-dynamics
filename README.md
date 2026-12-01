@@ -1,6 +1,10 @@
 # Nonlinear Dynamics
 [A Concise Introduction Interlaced with Code](https://link.springer.com/book/10.1007/978-3-030-91032-7)
 
+## Exercise 11.4
+[Code](https://github.com/ianwineman/nonlinear-dynamics/blob/main/exercises/11/4.jl)
+
+
 ## Exercise 11.2
 [Code](https://github.com/ianwineman/nonlinear-dynamics/blob/main/exercises/11/2.jl)
 
